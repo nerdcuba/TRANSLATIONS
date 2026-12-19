@@ -41,7 +41,7 @@ window.i18nDict.es = {
   "Edge swipe to back": "Deslizar Desde el Borde Para Volver Atrás",
   "Swipe from the configured screen edge": "Desliza el dedo desde el borde de la pantalla configurado",
   "Full screen mode": "Modo de Pantalla Completa",
-  "Use the entire display for Integrity Box": "Utiliza toda la pantalla para Caja de Integridad",
+  "Use the entire display for Integrity Box": "Utiliza toda la pantalla para Integrity Box",
   "Skip intro": "Omitir Intro",
   "Open Integrity Box directly without the intro screen": "Abrir Integrity Box directamente sin la pantalla de introducción",
   "Cache UI assets": "Almacenar en Caché los Recursos de la Interfaz",
@@ -535,7 +535,7 @@ window.i18nDict.es = {
   
   /* Keybox Source */
   "Default Source": "Fuente Predeterminada",
-  "Skip Integrity Box": "Omitir Caja de Integridad",
+  "Skip Integrity Box": "Omitir Integrity Box",
   "Unofficial Keybox Sources": "Fuentes no oficiales de Keybox",
   "Download": "Descargar",
   "Checking flags...": "Comprobando opciones...",
@@ -705,7 +705,7 @@ window.i18nDict.es = {
   "Disabled": "Desactivado",
 
   /* Warnings */
-  "Change IntegrityBox profile first": "Cambia primero el perfil de la Caja de Integridad",
+  "Change IntegrityBox profile first": "Cambia primero el perfil de Integrity Box",
   "Change your current profile brother": "Bro, cambia el perfil",
   "Check KSU availability": "Comprobar la disponibilidad de KSU",
 
@@ -714,7 +714,7 @@ window.i18nDict.es = {
   "2026": "2026",
   
   /* IntegrityBox Profile */
-  "IntegrityBox Profile": "Perfil de Caja de Integridad",
+  "IntegrityBox Profile": "Perfil de Integrity Box",
 
   /* Notes */
   "Notes": "Notas",
