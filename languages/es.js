@@ -1,47 +1,38 @@
 window.i18nDict = window.i18nDict || {};
 window.i18nDict.es = {
-  /* Main Page */
+  "2026": "2026",
   "Integrity Box": "Integrity Box",
   "System Overview": "Resumen del sistema",
   "Expand integrity status": "Ampliar estado de integridad",
   "Minimize integrity status": "Minimizar estado de integridad",
-  "KEYBOX INTEGRITY STATUS": "ESTADO DE INTEGRIDAD DE CAJA DE LLAVES",
+  "KEYBOX INTEGRITY STATUS": "ESTADO DE INTEGRIDAD DEL KEYBOX",
   "Checking": "Comprobando",
   "Dashboard": "Panel",
   "Announcements": "Anuncios",
   "Logs": "Registros",
-
-  /* Quick Actions */
   "Quick Actions": "Acciones Rápidas",
   "Bootloader Spoofers": "Suplantación del Bootloader",
-  "Control which app will use keybox": "Controla qué aplicaciones usarán la caja de llaves",
+  "Control which app will use keybox": "Controla qué aplicaciones usarán el Keybox",
   "Prop Spoofing": "Suplantador de Propiedades",
   "Global system property spoof": "Suplantación Global de Propiedades del Sistema",
   "Module Settings": "Ajustes del Módulo",
   "Customize module behaviour": "Personalizar el Comportamiento del Módulo",
   "Fix common issues without reboot": "Solucionar Problemas Comunes Sin Reiniciar",
-
-  /* Configuration */
   "Configuration": "Configuración",
   "Module core settings": "Ajustes Principales del Módulo",
-
-  /* Announcements */
   "UPDATES": "ACTUALIZACIONES",
   "Latest changes and news from Integrity Box.": "Últimos Cambios y Novedades de Integrity Box.",
   "Loading announcements...": "Cargando Anuncios...",
   "Unable to load announcements. Check your connection and try again.": "No se han podido cargar los anuncios. Comprueba tu conexión e inténtalo de nuevo.",
-
-  /* Interface */
   "Interface": "Interfaz",
   "UI Scale": "Escala de la Interfaz",
-
   "Reset UI settings?": "¿Restablecer la configuración de la interfaz?",
   "All interface settings will be restored to their default values.": "Todas las configuraciones de la interfaz se restaurarán a sus valores predeterminados.",
   "Standard": "Estándar",
   "Edge swipe to back": "Deslizar Desde el Borde Para Volver Atrás",
   "Swipe from the configured screen edge": "Desliza el dedo desde el borde de la pantalla configurado",
   "Full screen mode": "Modo de Pantalla Completa",
-  "Use the entire display for Integrity Box": "Utiliza toda la pantalla para Caja de Integridad",
+  "Use the entire display for Integrity Box": "Utiliza toda la pantalla para Integrity Box",
   "Skip intro": "Omitir Intro",
   "Open Integrity Box directly without the intro screen": "Abrir Integrity Box directamente sin la pantalla de introducción",
   "Cache UI assets": "Almacenar en Caché los Recursos de la Interfaz",
@@ -56,8 +47,6 @@ window.i18nDict.es = {
   "Edge gesture side": "Lado de los gestos en el borde",
   "Left edge": "Borde Izquierdo",
   "Right edge": "Borde Derecho",
-
-  /* Logs */
   "LOG FILES": "ARCHIVOS DE REGISTRO",
   "Available files": "Archivos Disponibles",
   "Scanning available logs...": "Buscando Registros Disponibles...",
@@ -86,30 +75,22 @@ window.i18nDict.es = {
   "Scan failed": "Falló al Escanear",
   "No files": "No hay archivos",
   "Open": "Abrir",
-
-  /* Tools */
   "Tools": "Herramientas",
-  "Keybox": "Caja de Llaves",
-  "Keybox Downloader": "Descargador de Caja de Llaves",
-  "Download and modify Keybox source": "Descarga y modifica la fuente de la Caja de Llaves",
-  "Import Keybox": "Importar Caja de Llaves",
-  "Set keybox from internal storage": "Establecer Caja de Llaves desde el Almacenamiento Interno",
-
-  /* Spoofing */
+  "Keybox": "Keybox",
+  "Keybox Downloader": "Descargador de Keybox",
+  "Download and modify Keybox source": "Descarga y modifica la fuente del Keybox",
+  "Import Keybox": "Importar Keybox",
+  "Set keybox from internal storage": "Establecer Keybox desde el almacenamiento interno",
   "Spoofing": "Suplantación",
-  "Play Integrity": "Integridad de Play",
+  "Play Integrity": "Play Integrity",
   "PIF fingerprint configuration": "Configuración de huellas digitales PIF",
   "ROM Spoofing": "Suplantanciín de ROM",
   "Custom ROM property overrides": "Modificaciones de propiedades en las ROM personalizadas",
   "Per App Spoofing": "Suplantación de identidad por aplicación",
   "App-specific property injection": "Inyección de propiedades específicas de la aplicación",
-
-  /* Maintenance */
   "Maintenance": "Mantenimiento",
   "Hide Sus Files": "Ocultar Archivos Sus(Root) ",
   "Obfuscate basic suspicious paths": "Ocultar las rutas básicas sospechosas",
-
-  /* More */
   "More": "Más",
   "Report a Problem": "Informe un Problema",
   "Send feedback to the developer": "Enviar comentarios al desarrollador",
@@ -127,8 +108,6 @@ window.i18nDict.es = {
   "Spanish": "Español",
   "Bahasa Indonesia": "Bahasa Indonesia",
   "Русский": "Русский",
-
-  /* System Overview */
   "System Overview dashboard": "Información General del Sistema",
   "Refresh dashboard": "Actualizar Panel",
   "Android": "Android",
@@ -142,15 +121,13 @@ window.i18nDict.es = {
   "Pixel Canary Config": "Configuración de Pixel Canary",
   "System Security Patch": "Parche de Seguridad del Sistema",
   "Pixel prop Config Expiry": "Configuración de Pixel Prop: Caducidad",
-  "No. of apps using keybox": "N.º de aplicaciones que utilizan caja de llaves",
+  "No. of apps using keybox": "N.º de aplicaciones que utilizan el Keybox",
   "Zygote Injection": "Zygote Inyección",
-  "Apps prevented from accessing keybox": "Se impide el acceso de las aplicaciones al almacén de llaves",
+  "Apps prevented from accessing keybox": "Apps sin acceso al Keybox",
   "Advanced Spoofing": "Suplantación Avanzada",
   "Boot Hash Config": "Configuración del Hash de Arranque",
   "RUNTIME": "TIEMPO DE EJECUCIÓN",
-
-  /* Integrity Status */
-  "Keybox is Banned": "Caja de Llaves está Bloqueado",
+  "Keybox is Banned": "El Keybox está bloqueado",
   "Unavailable": "No Disponible",
   "No Internet": "Sin Internet",
   "Strong": "Fuerte",
@@ -158,15 +135,11 @@ window.i18nDict.es = {
   "Banned": "Bloqueado",
   "Unknown": "Desconocido",
   "Offline": "Sin Conexión",
-  "Unofficial Keybox": "Caja de Llaves No Oficial",
-
-  /* Dashboard Status Values */
+  "Unofficial Keybox": "Keybox no oficial",
   "Partially disabled": "Parcialmente Desactivado",
   "Not configured": "Sin Configurar",
   "Configured": "Configurado",
   "days": "Días",
-
-  /* Dynamic Toasts */
   "DroidGuard has been restarted": "DroidGuard se ha reiniciado",
   "Blacklist Unnecessary Apps": "Lista Negra Para Aplicaciones Innecesarias",
   "Switched to Blacklist Mode": "Se ha activado el modo «Lista negra»",
@@ -176,7 +149,7 @@ window.i18nDict.es = {
   "Opening configuration..": "Abrir configuración..",
   "All changes will be applied immediately": "Todos los cambios se aplicarán de inmediato",
   "These will be applied till reboot": "Estos cambios se mantendrán hasta que se reinicie el sistema",
-  "Keybox has been updated": "Caja de llaves ha sido actualizado",
+  "Keybox has been updated": "El Keybox se ha actualizado",
   "These requires Reboot / Action": "Esto requiere Reinicio / Acción",
   "For those using ROM inbuilt spoofing": "Para quienes utilicen la función de suplantación integrada en la ROM",
   "Done": "Listo",
@@ -189,15 +162,13 @@ window.i18nDict.es = {
   "Detection Complete": "Detección completada",
   "Become a Supporter": "Conviértete en Colaborador",
   "What's wrong buddy?": "¿Qué te pasa, amigo?",
-  "Informs you about keybox & fingerprint validity": "Te informa sobre la validez de la caja de llaves y la huella",
+  "Informs you about keybox & fingerprint validity": "Te informa sobre la validez del Keybox y la huella",
   "Coming Soon": "Próximamente",
   "These are for custom ROM users": "Están destinadas a los usuarios de ROM personalizadas",
   "Some useful stuff you may need": "Algunas cosas útiles que quizá te puedan servir",
   "Paste your boot hash buddy": "Pega tu hash de arranque, amigo",
   "Boot hash operation complete": "Operación de hash de arranque completada",
   "Opening…": "Abriendo…",
-
-  /* Interface Toasts */
   "Edge swipe enabled": "Desplazamiento lateral activado",
   "Edge swipe disabled": "Desplazamiento lateral desactivado",
   "Edge tap enabled": "Toque lateral activado",
@@ -208,27 +179,17 @@ window.i18nDict.es = {
   "Tab swipe disabled": "Deslizamiento entre pestañas desactivado",
   "Back gesture: right edge": "Gesto de retroceso: borde derecho",
   "Back gesture: left edge": "Gesto de retroceso: borde izquierdo",
-
-  /* Accessibility */
   "Integrity status": "Estado de Integridad",
   "Back": "Atrás",
   "Support": "Soporte",
-
-  /* Verified Boot Hash */
   "Verified Boot Hash": "Hash de Arranque verificado",
   "Reset": "Restablecer",
   "Saved:": "Guardado:",
-
-  /* Validation */
   "Empty": "Vacío",
   "Too short": "Demasiado Corto",
   "Too long": "Demasiado Largo",
-
-  /* Messages */
   "Boot hash applied": "Hash de arranque aplicado",
   "Boot hash removed": "Hash de arranque removido",
-
-  /* Developer Mode */
   "Developer Mode": "Modo Desarrollador",
   "Help": "Ayuda",
   "Core Settings": "Ajustes Principales",
@@ -236,27 +197,17 @@ window.i18nDict.es = {
   "Zygote Debugging": "Depuracion Zygote",
   "Safe Mode": "Modo Seguro",
   "Agressive Mode": "Modo Agresivo",
-
-  /* Tools & Utility */
   "Tools & Utility": "Herramientas & Utilidades",
   "Sync with Canary": "Sincronizar con Canary",
   "Customize ZN": "Personalizar ZN",
   "Extract boot.img": "Extraer boot.img",
   "Inject HMA-OOS config": "Injectar la configuración de HMA-OOS",
-
-  /* Help */
-
-  /* Help - Core Settings */
   "Enable this if you are on a Pixel stock ROM or a ROM with built-in Play Integrity spoofing. It disables Zygisk-based injection to avoid conflicts.": "Activa esta opción si utilizas una ROM de la serie Pixel o una ROM con la función de suplantación de Play Integrity integrada. Desactiva la inyección basada en Zygisk para evitar conflictos.",
   "Enables verbose logging inside the module. Only use for debugging. Many banking and streaming apps detect verbose logs and may refuse to launch. You should not enabled this toggle unless you're reporting a bug.": "Activa el registro detallado dentro del módulo. Úsalo únicamente para la depuración. Muchas aplicaciones bancarias y de streaming detectan los registros detallados y pueden negarse a iniciarse. No debes activar esta opción a menos que vayas a informar de un error.",
   "This prevents custom-ROM-specific features from being used on stock firmware, where they may cause compatibility issues or unexpected behavior. YOU SHOULD NOT disable this if you're using STOCK ROM": "Esto evita que las funciones específicas de las ROM personalizadas se utilicen en el firmware de serie, donde podrían provocar problemas de compatibilidad o un comportamiento inesperado. NO DEBES desactivar esta opción si utilizas una ROM DE STOCK.",
-
-  /* Help - Tools & Utility */
   "Enables seamless, independent updates for language packs and hotfix patches without requiring a module upgrade or device reboot.": "Permite realizar actualizaciones independientes y sin interrupciones de los paquetes de idioma y los parches de corrección, sin necesidad de actualizar el módulo ni de reiniciar el dispositivo.",
   "You should enable this if you're using ZygiskNext. It automatically configured the best setup for your apps & modules by tweaking memory type, linker hooks, and denylist enforcement.": "Deberías activar esta opción si utilizas ZygiskNext. Configura automáticamente la mejor configuración para tus aplicaciones y módulos ajustando el tipo de memoria, los enrutadores de enlace y la aplicación de la lista de exclusión.",
   "Extracts the active boot image from your device for backup or manual patching purposes. Output is saved to /sdcard/BootImages.": "Extrae la imagen de arranque activa de tu dispositivo para realizar copias de seguridad o aplicar parches manualmente. El resultado se guarda en /sdcard/BootImages.",
-
-  /* Toasts */
   "KSU not available": "KSU no disponible",
   "Safe Mode enabled": "Modo Seguro Activado",
   "Safe Mode disabled": "Modo Seguro Desactivado",
@@ -270,25 +221,17 @@ window.i18nDict.es = {
   "Boot extraction failed": "La extración de Boot falló",
   "HMA-OOS config injected": "Se ha aplicado la configuración HMA-OOS",
   "HMA injection failed": "Error en la inyección de HMA",
-  
-  /* Meow Downloader */
   "Meow Downloader": "Meow Downloader",
   "Output: /sdcard/Download/IntegrityModules": "Salida: /sdcard/Download/IntegrityModules",
   "Download Selected": "Descargar lo seleccionado",
   "Download Progress": "Progreso de la descarga",
   "Modules": "Módulos",
-
-  /* Info */
   "Files are saved to": "Los archivos se guardan en",
   "Toggle items to queue them for download": "Marca los elementos para añadirlos a la cola de descarga",
-
-  /* Status */
   "Pending": "Pendiente",
   "Queued": "En cola",
   "Downloading...": "Descargando...",
   "No downloader": "Sin programa de descarga",
-
-  /* Toasts */
   "All items selected": "Todos los elementos seleccionados",
   "All items cleared": "Todos los elementos borrados",
   "Nothing selected": "Nada seleccionado",
@@ -296,8 +239,6 @@ window.i18nDict.es = {
   "Finished:": "Finalizado:",
   "done": "Terminado",
   "failed": "falló",
-
-  /* Download Items */
   "Zygisk Next": "Zygisk Next",
   "Meow Zygisk": "Meow Zygisk",
   "TEE Simulator": "TEE Simulator",
@@ -312,14 +253,10 @@ window.i18nDict.es = {
   "Thor": "Thor",
   "MeowAssistant": "MeowAssistant",
   "AndroidFaker": "AndroidFaker",
-
-  /* Download Types */
   "zip": "zip",
   "apk": "apk",
   "json": "json",
   "kpm": "kpm",
-  
-  /* Control Centre */
   "Control Centre": "Centro de control",
   "Auto Run": "Ejecución automática",
   "Safe Mode is enabled to prevent custom-ROM-specific features from being used on stock ROM, where they may cause compatibility issues or unexpected behavior. If you’re using a custom ROM or understand the risks of enabling these features on stock firmware, you can disable Safe Mode from Advanced Mode.": "El modo seguro está activado para evitar que se utilicen funciones específicas de las ROM personalizadas en la ROM de fábrica, donde podrían provocar problemas de compatibilidad o un comportamiento inesperado. Si utilizas una ROM personalizada o conoces los riesgos que conlleva activar estas funciones en el firmware de fábrica, puedes desactivar el modo seguro desde el modo avanzado.",
@@ -330,8 +267,6 @@ window.i18nDict.es = {
   "Kernel (Not recommended to enable)": "Kernel (No se recomienda activarlo)",
   "Reboot required to apply changes": "Es necesario reiniciar para aplicar los cambios",
   "Refresh States": "Actualizar estados",
-
-  /* Reboot Flags */
   "Hide Lineage": "Ocultar Lineage",
   "Nuke Lineage": "Eliminar rastros de Lineage",
   "Hide Custom ROM": "Ocultar ROM personalizada",
@@ -345,52 +280,38 @@ window.i18nDict.es = {
   "Hide SUS Files": "Ocultar archivos SUS",
   "Hide Recovery": "Ocultar Recovery",
   "Skip System Patch": "Omitir el parche del sistema",
-
-  /* Reboot Flag Labels */
   "custom ROM": "ROM personalizada",
   "reboot": "reinicio",
   "bootloop risk": "riesgo de bootloop",
   "not recommended": "no recomendado",
   "root traces": "rastros de root",
-
-  /* Reboot Flag Descriptions */
   "Spoofs LineageOS-specific properties on boot so apps cannot detect you are running a LineageOS-based custom ROM.": "Finge las propiedades específicas de LineageOS al arrancar, de modo que las aplicaciones no puedan detectar que estás utilizando una ROM personalizada basada en LineageOS.",
   "Aggressively removes all LineageOS traces including props, services and build fingerprints on boot.": "Elimina de forma exhaustiva todos los rastros de LineageOS, incluidos los archivos «props», los servicios y las huellas de compilación, al arrancar el sistema.",
   "Generic custom ROM hiding that spoofs build.props to appear as stock Android on boot.": "ROM personalizada genérica que oculta su naturaleza y falsifica el archivo «build.props» para que, al arrancar, parezca un Android de serie.",
   "Spoofs LineageOS build properties. Disable if camera or other hardware fails.": "Falsifica las propiedades de compilación de LineageOS. Desactívalo si la cámara u otro componente de hardware falla.",
   "Hides custom ROM debug fingerprint traces from app detection.": "Oculta los rastros de depuración de las ROM personalizadas para que las aplicaciones no los detecten.",
   "Spoofs build type from userdebug to user to appear as unmodified device.": "Simula el tipo de compilación de userdebug a user para que el sistema aparezca como un dispositivo original y sin modificaciones.",
-  "Spoofs build tags to release-keys instead of test-keys.": "Las compilaciones de prueba generan etiquetas para las llaves de lanzamiento en vez de llaves de prueba.",
+  "Spoofs build tags to release-keys instead of test-keys.": "Falsifica las etiquetas de compilación como release-keys en lugar de test-keys.",
   "Fakes device encryption status to appear as encrypted": "Finge el estado de cifrado del dispositivo para que parezca que está cifrado",
   "Spoofs SELinux status to report as enforcing. WARNING: May cause bootloops on some devices. Use with caution.": "Finge el estado de SELinux para que aparezca como «enforcing». ADVERTENCIA: Puede provocar bucles de arranque en algunos dispositivos. Úsalo con precaución.",
   "Hides PIF-related hooks and detection traces on boot, it may automatically enable inbuilt ROM spoofing.": "Oculta los hooks y los rastros de detección relacionados con el PIF durante el arranque; es posible que active automáticamente la suplantación de ROM integrada.",
   "Cleans suspicious files and directories that may reveal root access or module presence on boot.": "Elimina los archivos y directorios sospechosos que puedan revelar acceso de root o la presencia de módulos al arrancar el sistema.",
   "Hides custom recovery presence by spoofing recovery path.": "Oculta la presencia de un recovery personalizado falsificando la ruta de recovery.",
   "Prevents spoofing of the security patch date. Use if banking apps detect patch mismatch. Disabling this can cause play integrity failure on old ROMs/Android versions": "Evita la falsificación de la fecha del parche de seguridad. Úsalo si las aplicaciones bancarias detectan una discrepancia en el parche. Desactivar esta opción puede provocar errores de integridad en la reproducción en ROM o versiones antiguas de Android.",
-
-  /* Action Flags */
   "Clear LSposed": "Borrar LSposed",
   "Clear Gapps Logs": "Borrar Registros de Gapps",
   "Clear Module Logs": "Borrar Registro de Modulos",
   "OTA Fix": "Actualización OTA Fix",
   "action": "Acción",
-
-  /* Action Flag Descriptions */
   "Removes LSposed framework traces from the system.": "Elimina los rastros del framework LSposed del sistema",
   "Wipes Google Apps log files to avoid custom ROM detection.": "Borra los archivos de registro de Google Apps para evitar que se detecte una ROM personalizada.",
   "Wipes all module-related log files to clean detection traces.": "Borra todos los archivos de registro relacionados con los módulos para eliminar los rastros de detección",
   "Fixes LineageOS OTA update errors caused by spoofed properties.": "Corrige los errores de actualización OTA de LineageOS provocados por propiedades falsificadas.",
-
-  /* General */
   "Update OMK build": "Actualizar la compilación de OMK",
   "Skip TEEsim": "Omitir TEEsim",
   "No Redirect": "Sin redirección",
-
-  /* General Descriptions */
-  "This fixes keybox download errors in some regions": "Esto soluciona los errores de descarga de la caja de llaves en algunas regiones.",
+  "This fixes keybox download errors in some regions": "Esto soluciona los errores de descarga del Keybox en algunas regiones.",
   "Disables automatic Telegram link redirects from the WebUI.": "Desactiva los redireccionamientos automáticos de enlaces de Telegram desde la WebUI",
-
-  /* Kernel */
   "Spoof Build Time": "Simular la fecha/hora de compilación",
   "Hide Custom Kernel": "Ocultar el kernel personalizado",
   "No Gore": "Sin contenido gore",
@@ -402,8 +323,6 @@ window.i18nDict.es = {
   "All of Above": "Todo lo anterior",
   "bootloop / soft brick risk": "bucle de arranque / riesgo de «soft brick",
   "bootloop / hard brick risk": "bucle de arranque / riesgo de bloqueo total",
-
-  /* Kernel Descriptions */
   "Fixed duck detector system & kernel build date mismatch detection": "Se ha corregido el sistema de detección de «duck» y la detección de discrepancias en la fecha de compilación del kernel",
   "Fixes custom kernel detection": "Corrige la detección de kernels personalizados",
   "Hides emojis & special characters from kernel string": "Oculta los emojis y los caracteres especiales de las cadenas del kernel",
@@ -413,13 +332,9 @@ window.i18nDict.es = {
   "spoofs CMDline": "Suplanta CMDline",
   "Hides Kernel name strings": "Oculta las cadenas con el nombre del kernel",
   "Hides everything": "Oculta todo",
-
-  /* Risk */
   "High Risk": "Alto Riesgo",
   "Medium Risk": "Mediano Riesgo",
   "Low Risk": "Bajo Riesgo",
-
-  /* Dynamic Messages */
   "Redirect disabled": "Redirección desactivado",
   "Redirect enabled": "Redirección activado",
   "Reboot your device": "Reinicio tu dispositivo",
@@ -455,43 +370,27 @@ window.i18nDict.es = {
   "Safe mode is active. Disable safe mode in advanced settings to use this feature.": "El modo seguro está activado. Desactiva el modo seguro en los ajustes avanzados para utilizar esta función.",
   "States refreshed": "Estados actualizados",
   "Safe mode disabled incompatible flags": "Modo seguro desactivado: indicadores de incompatibilidad",
-
-  /* Information Modal */
   "Reboot Flags": "Opciones de reinicio",
   "Action Flags": "Opciones de acción",
   "Kernel (requires reboot)": "Kernel (requiere reinicio)",
-  
-  /* Hide My Files */
   "Hide My Files": "Ocultar Mis Archivos",
   "HIDE": "Ocultar",
   "UNHIDE": "Mostrar",
-
-  /* Statistics */
   "Detected": "Detectado",
   "Selected": "Seleccionado",
   "Warnings": "Advertencias",
-
-  /* Toolbar */
   "All Move": "Mover Todo",
   "All Rename": "Renombrar Todo",
-
-  /* Empty State */
   "No suspicious files detected": "No se han detectado archivos sospechosos",
-
-  /* Item Information */
   "Size:": "Tamaño:",
   "Too big to move": "Demasiado pesado para mover",
   "Remove it from recovery": "Eliminarlo del recovery",
   "Too Big": "Demasiado pesado",
   "Move to Vault": "Mover a boveda",
   "Rename / Mask": "Renombrar / Enmascarar",
-
-  /* Information */
   "About Hide My Files": "Acerca de «Ocultar mis archivos»",
   "Moves the selected file or folder to a hidden vault directory. The original path will appear completely empty or missing to any app that checks for it.": "Mueve el archivo o la carpeta seleccionados a un directorio oculto de la bóveda. La ruta original aparecerá completamente vacía o no aparecerá en ninguna aplicación que la compruebe.",
   "Renames the file or folder with a random 12-character string. The content stays in the same location but is unrecognizable by name.": "Cambia el nombre del archivo o la carpeta por una cadena aleatoria de 12 caracteres. El contenido permanece en la misma ubicación, pero ya no se reconoce por su nombre.",
-
-  /* Actions */
   "All detected items selected": "Todos los elementos detectados seleccionados",
   "All items deselected": "Todos los elementos deseleccionados",
   "All items set to Move to Vault": "Todos los elementos están configurados para «Mover a la bóveda».",
@@ -501,98 +400,54 @@ window.i18nDict.es = {
   "Cannot select this item": "No se puede seleccionar este artículo",
   "Hide completed": "Ocultar completado",
   "Unhide completed!": "Mostrar completado!",
-
-  /* Dynamic Errors / Status */
-  
-  /* Keybox Loader */
-  "Keybox Loader": "Cargador de Cajas de Llaves",
-  "Available Keyboxes": "Disponible Caja de Llaves",
+  "Keybox Loader": "Cargador de Keybox",
+  "Available Keyboxes": "Keyboxes disponibles",
   "Scanning...": "Escaneando...",
   "Refresh": "Actualizar",
   "Scanning Download...": "Escaneando Descarga...",
-
-  /* Keybox List */
   "Set": "Establecer",
   "No XML files found": "Ningun archivo XML encontrado",
   "Unable to scan Download": "No se puede escanear la descarga",
   "1 XML file found": "1 archivo XML encontrado",
   "XML files found": "Archivos XML encontrado",
   "Unknown date": "Fechad Desconocida",
-
-  /* Confirmation */
-  "Set Keybox": "Establecer Caja de Llaves",
+  "Set Keybox": "Establecer Keybox",
   "Choose destination": "Elegir destino",
-
-  /* Destinations */
   "OH MY KEYMINT": "OH MY KEYMINT",
   "TRICKY STORE / OOS / TEE SIMULATOR RS": "TRICKY STORE / OOS / TEE SIMULATOR RS",
   "TEE SIMULATOR": "TEE SIMULATOR",
-
-  /* Messages */
   "Success": "Éxito",
-  "Keybox set to": "Caja de llaves configurada en",
-  "Failed to set keybox": "Falló para establecer caja de llaves",
-  
-  /* Keybox Source */
+  "Keybox set to": "Keybox configurado en",
+  "Failed to set keybox": "No se pudo establecer el Keybox",
   "Default Source": "Fuente Predeterminada",
-  "Skip Integrity Box": "Omitir Caja de Integridad",
-  "Unofficial Keybox Sources": "Fuentes no oficiales de Caja de claves",
+  "Skip Integrity Box": "Omitir Integrity Box",
+  "Unofficial Keybox Sources": "Fuentes no oficiales de Keybox",
   "Download": "Descargar",
   "Checking flags...": "Comprobando opciones...",
   "IntegrityBox © 2026": "IntegrityBox © 2026",
-
-  /* Sources */
   "YuriKey": "YuriKey",
   "Specter": "Specter",
   "Tricky Addon": "Tricky Addon",
   "Always Strong": "Always Strong",
-
-  /* Status */
   "Active:": "Activo:",
   "No source selected": "Fuente no seleccionado",
-
-  /* Actions */
   "Source disabled": "Fuente desactivada",
   "Source enabled": "Fuente activada",
-
-  /* Errors */
-
-  /* Help */
   "What does this do?": "¿Qué hace esto?",
-  "Keybox Source": "Fuente de Caja de Llaves",
+  "Keybox Source": "Fuente del Keybox",
   "Source Selection": "Selección de Fuentes",
   "Each download session allows you to choose only one keybox source. Using multiple sources at the same time isn’t supported because the files could conflict with one another": "En cada sesión de descarga solo puedes elegir una fuente de Keybox. No es posible utilizar varias fuentes al mismo tiempo, ya que los archivos podrían entrar en conflicto entre sí.",
-  "Skip Integrity Box toggle": "Omitir interruptor de Caja de Llaves",
+  "Skip Integrity Box toggle": "Interruptor «Omitir Integrity Box»",
   "When you click the ACTION button, the default IntegrityBox keybox source will be disabled, and the unofficial source you selected will be used instead": "Al hacer clic en el botón «ACCIÓN», se desactivará la fuente predeterminada de IntegrityBox y, en su lugar, se utilizará la fuente no oficial que hayas seleccionado.",
   "Download Button": "Botón de Descarga",
   "You can download the keybox from any of the unofficial sources mentioned above by clicking the Download button. The downloaded keybox will automatically replace the existing keybox at its current path, so no manual changes or configuration are required": "Puedes descargar el keybox desde cualquiera de las fuentes no oficiales mencionadas anteriormente haciendo clic en el botón «Descargar». El keybox descargado sustituirá automáticamente al keybox existente en su ruta actual, por lo que no es necesario realizar ningún cambio ni configuración manual.",
-  
-  /* AutoPilot Manager */
-
-  /* System Status */
   "Checking...": "Comprobando...",
   "None": "Ninguno",
-
-  /* Execution Mode */
-
-  /* Loader */
-
-  /* Heartbeat Status */
   "Not running": "No ejecutándose",
-
-  /* Time */
   "Never": "Nunca",
-
-  /* GitHub Status */
-
-  /* Toasts */
   "AutoPilot enabled": "AutoPilot activado",
   "AutoPilot disabled": "AutoPilot desactivado",
-  
-  /* Device Spoofer */
   "Device Spoofer": "Suplantador de Dispositivo",
-
-  /* Status */
   "Zygisk Missing": "Falta Zygisk",
   "Zygisk Active": "Zygisk Activo",
   "Spoofing Off": "Suplantación Apagada",
@@ -600,8 +455,6 @@ window.i18nDict.es = {
   "0 apps": "0 aplicaciones",
   "app": "aplicación",
   "apps": "aplicaciones",
-
-  /* Master Control */
   "Master Control": "Control Maestro",
   "Spoof Apps": "Suplantación de Aplicaciones",
   "About Spoof Apps": "Acerca de «Suplantación de aplicaciones»",
@@ -612,64 +465,40 @@ window.i18nDict.es = {
   "3. Clear data of target apps to apply changes": "3. Borrar los datos de las aplicaciones de destino para aplicar los cambios",
   "Requires Zygisk. Won't work in Zygisk-less mode.": "Requiere Zygisk. No funciona en modo Zygisk-less.",
   "This feature depends on Zygisk. You're running in Zygisk-less mode, so per-app spoofing is unavailable.": "Esta función depende de Zygisk. Estás utilizando el modo Zygisk-less, por lo que la suplantación por aplicación no está disponible.",
-
-  /* App List */
   "App List": "Lista de Aplicaciones",
   "System Apps": "Aplicaciones del Sistema",
   "Deselect All": "Deseleccionar Todo",
   "Filter by app name...": "Filtrar por nombre de aplicación...",
   "Loading apps...": "Cargando aplicaciones...",
-
-  /* Locked State */
   "Feature Unavailable": "Función No Disponible",
   "Zygisk is required for per-app spoofing. Enable Zygisk in your root manager, ensure IntegrityBox is flashed, then reboot.": "Zygisk es necesario para la suplantación de identidad por aplicación. Activa Zygisk en tu gestor de root, asegúrate de que IntegrityBox esté instalado y, a continuación, reinicia el dispositivo.",
-
-  /* Modal */
   "Backups": "Copias de Seguridad",
   "Restore Backup": "Restaurar Copia de Seguridad",
   "Close": "Cerrar",
   "No backups found": "No Se Encontraron Copias de Seguridad",
-
-  /* App Actions */
   "Removed from targets": "Eliminado de los objetivos",
   "Added to targets": "Añadidos a los objetivos",
   "Added all visible apps": "Se han añadido todas las aplicaciones visibles",
   "Removed all visible apps": "Se han eliminado todas las aplicaciones visibles",
-
-  /* Spoofing */
   "Spoof Apps enabled": "Suplantación de aplicaciones activado",
   "Spoof Apps disabled": "Suplantación de aplicaciones desactivado",
-
-  /* Backup / Restore */
   "Backup saved to": "La copia de seguridad se ha guardado en",
   "Backup failed": "Copia de Seguridad falló",
   "Backup restored": "Copia de Seguridad restauradas",
   "Restore failed": "Restaurar falló",
-  
-  /* Play Integrity Box */
-  "Play Integrity Box": "Integridad de Play",
-
-  /* Information */
+  "Play Integrity Box": "Play Integrity Box",
   "What do these do?": "¿Qué hacen estas opciones?",
-
-  /* Zygisk Injection */
   "Zygisk Injection": "Inyeccion Zygisk",
   "Resume Zygisk": "Reanudar Zygisk",
   "Zygisk injection is paused. Tap to resume.": "La inyección de Zygisk se ha detenido. Toca para reanudarla.",
   "Pause Zygisk": "Zygisk Pausado",
   "Tap to pause zygisk injection": "Toca para pausar la inyección de Zygisk",
-
-  /* Customize Integrity Behaviour */
   "Customize Integrity Behaviour": "Personalizar el comportamiento de «Integridad»",
   "Advanced Mode": "Modo Avanzado",
   "Skip JSON": "Omitir JSON",
   "Skip Key": "Omitir Llave",
-
-  /* Behaviour Descriptions */
   "Generates a valid meow.json file in your device's internal storage (/sdcard) whenever you trigger the Integrity Box action. The generated file can then be manually imported into your custom ROM's spoofing settings. Recommended for users running Integrity Box in ZYGISKLESS Mode. (ROM's inbuilt spoofing).": "Genera un archivo «meow.json» válido en el almacenamiento interno de tu dispositivo (/sdcard) cada vez que activas la acción de Integrity Box. A continuación, el archivo generado se puede importar manualmente a la configuración de suplantación de identidad de tu ROM personalizada. Recomendado para usuarios que ejecutan Integrity Box en modo ZYGISKLESS (suplantación de identidad integrada en la ROM).",
   "Generates a valid keybox.xml file in your device's internal storage (/sdcard) whenever you trigger the Integrity Box action. The generated file can then be manually imported into your custom ROM's spoofing settings. Recommended for users running Integrity Box in ZYGISKLESS Mode. (ROM's inbuilt spoofing).": "Genera un archivo keybox.xml válido en el almacenamiento interno de tu dispositivo (/sdcard) cada vez que activas la acción de Integrity Box. A continuación, el archivo generado se puede importar manualmente a la configuración de suplantación de identidad de tu ROM personalizada. Recomendado para usuarios que ejecutan Integrity Box en modo ZYGISKLESS (suplantación de identidad integrada en la ROM).",
-
-  /* PIF Controls */
   "PIF Controls": "Controles de Reparación de Integridad",
   "Pixelify Playstore": "Píxelify Playstore",
   "Pixel Fingerprint": "Huella Digital Píxel",
@@ -677,24 +506,16 @@ window.i18nDict.es = {
   "GMS Spoof": "Suplantación de Servicios móviles de Google",
   "Attestation API": "Certificación API",
   "ROM Signature": "Firma de la ROM",
-
-  /* PIF Descriptions */
   "Spoofs latest canary Pixel-exclusive build properties to playstore. Keep this enabled if your android version is 13 or higher": "Falsifica las últimas propiedades de la versión «Canary» exclusiva para Pixel en Play Store. Mantén esta opción activada si tu versión de Android es la 13 o superior.",
   "Latest canary imprint": "Última versión de Canary",
   "System build Properties": "Propiedades de la compilación del sistema",
   "GMS properties": "Propiedades de los Servicios móviles de Google",
   "Breaks Google Wallet": "Rompe Billetera de Google",
   "OEM-signed mask": "Máscara firmada por el fabricante original (OEM)",
-  "Use if keybox is banned": "Utilizar si se ha bloqueado la caja de llaves",
-
-  /* Information Modal */
+  "Use if keybox is banned": "Utilizar si se ha bloqueado el Keybox",
   "Flag:": "Opción:",
   "Key:": "Llave:",
-
-  /* Actions */
   "Restart Services": "Reiniciar Servicios",
-
-  /* Toasts */
   "Saved": "Guardado",
   "Zygisk resumed": "Zygisk reanudado",
   "Zygisk paused": "Zygisk pausado",
@@ -703,68 +524,35 @@ window.i18nDict.es = {
   "zygiskless mode has been enabled": "Se ha activado el modo «zygiskless»",
   "Enabled": "Activado",
   "Disabled": "Desactivado",
-
-  /* Warnings */
-  "Change IntegrityBox profile first": "Cambia primero el perfil de la Caja de Integridad",
+  "Change IntegrityBox profile first": "Cambia primero el perfil de IntegrityBox",
   "Change your current profile brother": "Bro, cambia el perfil",
   "Check KSU availability": "Comprobar la disponibilidad de KSU",
-
-  /* Footer */
   "IntegrityBox": "IntegrityBox",
-  "2026": "2026",
-  
-  /* IntegrityBox Profile */
-  "IntegrityBox Profile": "Perfil de Caja de Integridad",
-
-  /* Notes */
+  "IntegrityBox Profile": "Perfil de IntegrityBox",
   "Notes": "Notas",
-
-  /* Actions */
-
-  /* Profile Information */
   "About": "Acerca de",
   "Pixelify": "Píxelify",
   "Legacy": "Legacy",
   "Meta": "Meta",
-
-  /* Action Information */
   "Actions": "Acciones",
-
-  /* Loader */
-
-  /* Toasts */
   "Applying": "Aplicando",
   "Command failed": "Comando falló",
-  
-  /* Prop Spoofer */
   "Prop Spoofer": "Suplantador de Propiedades",
   "Powered by IntegrityBox": "Desarrollado por IntegrityBox",
-
-  /* Warnings */
   "Safe Mode Active - Props Spoofer Locked": "Modo Seguro Activo - Suplantador de Propiedades Bloqueado",
-
-  /* Controls */
   "Select All": "Seleccionar Todo",
   "Clear All": "Desmarcar todo",
   "Duck Props": "Propiedades Duck",
   "Apply": "Aplicar",
-
-  /* Execution Log */
   "Execution Log": "Registro de ejecución",
-
-  /* Sections */
   "Reset Props": "Restablecer Propiedades",
   "Duck Detector Props": "Detector de Propiedades Duck",
   "Hook Props": "Interceptar Propiedades",
   "Delete Props": "Borrar Propiedades",
-
-  /* Status */
   "Ready": "Listo",
   "Applying...": "Aplicando...",
   "Complete": "Completado",
   "Error": "Error",
-
-  /* Reset Props */
   "USB Debug Block": "Bloquear depuración USB",
   "MTP Only Mode": "Modo solo MTP",
   "ADB Root Off": "Apagar Root ADB",
@@ -781,12 +569,8 @@ window.i18nDict.es = {
   "OEM Lock": "Bloqueo OEM",
   "No Emulator": "Sin emulador",
   "Nuke Trash": "Eliminar basura",
-
-  /* Duck Detector Props */
   "Build Tags": "Etiquetas de compilación",
   "Build Type": "Tipo de compilación",
-
-  /* Delete Props */
   "Lineage Device": "Dispositivo Lineage",
   "crDroid Device": "Dispositivo crDroid",
   "Build Flavor": "Variante de compilación",
@@ -873,8 +657,6 @@ window.i18nDict.es = {
   "Axion Release": "Lanzamiento de Axion",
   "Axion Maintainer": "Mantenedor de Axion",
   "Axion Processor": "Procesador de Axion",
-
-  /* Dynamic / Scan Messages */
   "Hook Props skipped": "Omitir Interceptor de Propiedades",
   "Hook Props enabled": "Interceptor de Propiedades activado",
   "Scanning for Duck Props...": "Escaneando Propiedades Duck...",
@@ -889,16 +671,12 @@ window.i18nDict.es = {
   "No additional ROM keyword props found": "No se han encontrado propiedades adicionales de la palabra clave ROM",
   "additional ROM keyword prop(s) found": "Se han encontrado propiedades adicionales de la palabra clave ROM",
   "ROM keyword scan failed:": "Falló análisis de palabra clave de la ROM:",
-
-  /* Tips */
   "Hook/PIF props detected - enable Hook Props to clean them": "Se han detectado elementos Interceptor/PIF: activa «Interceptar Propiedades» para eliminarlos",
   "ROM props detected - enable Delete Props to remove them": "Se han detectado propiedades ROM: activa la opción «Eliminar propiedades» para eliminarlas",
   "Auto-scanning device for recommendations...": "Auto-escaneando dispositivo para recomendaciones...",
   "Auto-scan complete - recommendations generated": "Auto-escaneo completado - recomendaciones generadas",
   "Auto-scan complete - no issues detected": "Auto-escaneo completado - ningun problema detectado",
   "Auto-scan failed:": "Auto-escanear falló:",
-
-  /* Verification */
   "=== VERIFYING APPLIED PROPS ===": "=== COMPROBACIÓN DE LAS PROPIEDADES APLICADAS ===",
   "MISMATCH: expected": "DISCREPANCIA: se esperaba",
   "got": "se obtuvo",
@@ -907,8 +685,6 @@ window.i18nDict.es = {
   "verified removed": "verificado eliminado",
   "=== ALL PROPS VERIFIED OK ===": "=== TODAS LAS PROPIEDADES VERIFICADAS CORRECTAMENTE ===",
   "=== SOME PROPS MISMATCHED ===": "=== ALGUNAS PROPIEDADES NO COINCIDEN ===",
-
-  /* Execution */
   "Safe Mode active - Execution blocked": "Modo Seguro activo: Ejecución bloqueada",
   "Safe Mode: Spoofer locked": "Modo Seguro: Suplantador bloqueado",
   "No items selected": "No hay elementos seleccionados",
@@ -920,38 +696,24 @@ window.i18nDict.es = {
   "Compacting prop database...": "Compactando la base de datos de propiedades...",
   "Compacted": "Compactado",
   "=== EXECUTION COMPLETE (": "=== EJECUCIÓN FINALIZADA (",
-
-  /* API */
   "KSU API not available": "La API de KSU no está disponible",
   "KSU API unavailable": "La API de KSU no está disponible",
-
-  /* Information */
   "Blue": "Azul",
   "Pink": "Rosado",
   "Purple": "Morado",
   "Green": "Verde",
   "Red": "Rojo",
-  
-  /* Repair Mode */
   "Repair Mode": "Modo Reparación",
   "powered by IntegrityBox": "desarrollado por IntegrityBox",
   "Info": "Información",
   "%": "%",
   "Click Me": "Clickeame",
-
-  /* Status */
   "Ready to Repair": "Listo Para Reparar",
   "Tap the button to begin": "Pulsa el botón para empezar",
-
-  /* Information */
   "About Repair Mode": "Acerca de Reparación modo",
   "Got it": "Entendido",
-
-  /* Help Center */
   "Help Center": "Centro de Ayuda",
   "Support & Resources": "Soporte & Recursos",
-
-  /* Support */
   "Report Bug": "Reportar Problema",
   "Submit issues to Telegram": "Enviar problemas a Telegram",
   "Support Group": "Grupo de Soporte",
@@ -960,72 +722,40 @@ window.i18nDict.es = {
   "Latest news & releases": "Últimas Novedades & Lanzamientos",
   "Source Code": "Codigo Fuente",
   "View on GitHub": "Ver en GitHub",
-
-  /* Actions */
   "Export Report": "Exportar Reporte",
   "Generate diagnostic logs": "Generar registros de diagnostico",
-
-  /* Toasts */
   "Opening...": "Abriendo...",
   "Failed to open link": "Falló al abrir el link",
   "Failed to export": "Falló al exportar",
-
-  /* Footer */
   "IntegrityBox • 2026": "IntegrityBox • 2026",
-  
-  /* GMS Spoofing Manager */
-
-  /* Sections */
   "Google Play Services": "Servicios de Google Play",
   "Google Play Store": "Google Play Store",
-
-  /* GMS Spoofing */
   "Resume the ROM's inbuilt GMS spoofing": "Reanude la suplantación de GMS integrada en la ROM",
   "Pause the ROM's inbuilt GMS spoofing": "Detener la suplantación de GMS integrada en la ROM",
-
-  /* Play Store Spoofing */
   "Resume the ROM's inbuilt Play Store spoofing": "Reanudar la suplantanción de Play Store integrada en la ROM",
   "Pause the ROM's inbuilt Play Store spoofing": "Pausar la suplantanción de Play Store integrada en la ROM",
-
-  /* Information */
   "These options are intended for": "Estas opciones están destinadas a ",
   "custom ROM users": "usuarios de ROMs personalizadas",
-
-  /* Reboot */
   "Reboot Device": "Reiniciar Dispositivo",
   "Reboot Device?": "Reiniciar Dispositivo?",
   "A reboot is required for the spoofing configuration changes to take effect.": "Es necesario reiniciar el dispositivo para que los cambios en la configuración de suplantación surtan efecto.",
   "Reboot": "Reiniciar",
-
-  /* Loader */
-
-  /* Toasts */
   "Reboot to apply changes": "Reinicie para aplicar los cambios",
   "Failed to apply changes": "Error al aplicar los cambios",
   "Rebooting device...": "Reiniciando el dispositivo...",
   "Reboot command failed": "Error en el comando de reinicio",
-  
-  /* Translation Team */
   "Translation Team": "Equipo de Traducción",
   "Contributors": "Contribuyentes",
   "The people helping make Integrity Box available to users around the world.": "Las personas que contribuyen a que Integrity Box esté disponible para los usuarios de todo el mundo.",
-
-  /* Contributor */
   "Contributor": "Contribuyente",
   "Language:": "Idioma:",
   "View profile": "Ver perfil",
-
-  /* Loading & Errors */
   "Opening link...": "Abriendo link...",
   "No contributors found.": "Contribuyente no encontrado.",
   "Unable to load contributors": "No se han podido cargar los colaboradores",
   "Unknown error": "Error desconocido",
-  
-  /* Bootloader Spoofer */
   "Bootloader Spoofer": "Suplantacion de Bootloader",
   "Powered by Integrity Box": "Desarrollado por Integrity Box",
-
-  /* Search & Stats */
   "Search packages...": "Buscar paquetes...",
   "Apps": "Aplicaciones",
   "Spoofed": "Suplantado",
@@ -1033,25 +763,17 @@ window.i18nDict.es = {
   "Spoof All": "Suplantar Todo",
   "Blacklist All": "Todo En Lista Negra",
   "No apps match your search": "Ninguna aplicación coincide con la búsqueda",
-
-  /* Actions */
   "Backup": "Copia de Seguridad",
   "Restore": "Restaurar",
-
-  /* Information */
   "About Bootloader Spoofer": "Acerca de Suplantacion de Bootloader",
-  "Checked apps will be able to use the keybox to pass Play Integrity checks.": "Las aplicaciones verificadas podrán utilizar la caja de llaves para superar las comprobaciones de integridad de Play.",
+  "Checked apps will be able to use the keybox to pass Play Integrity checks.": "Las aplicaciones marcadas podrán utilizar el Keybox para superar las comprobaciones de Play Integrity.",
   "Blacklist": "Lista negra",
   "Blacklisted apps are excluded entirely. They are removed from spoofed and blocked from processing. Removing an app from the blacklist automatically restores it to spoofed.": "Las aplicaciones incluidas en la lista negra quedan totalmente excluidas. Se eliminan de la categoría «suplantadas» y se bloquea su procesamiento. Al eliminar una aplicación de la lista negra, esta vuelve automáticamente a la categoría «suplantadas».",
-
-  /* Confirmation */
   "Confirm": "Confirmar",
   "Are you sure?": "Estás seguro?",
   "Cancel": "Cancelar",
   "This will add all available apps to the spoofed list. Apps currently blacklisted will not be affected.": "Esto añadirá todas las aplicaciones disponibles a la lista de aplicaciones suplantadas. Las aplicaciones que ya figuran en la lista negra no se verán afectadas.",
   "This will blacklist all apps and remove them from spoofed. Are you sure?": "Esto añadirá todas las aplicaciones a la lista negra y las eliminará de «suplantadas». ¿Estás seguro?",
-
-  /* Spoofing */
   "Package is blacklisted": "Paquete esta en la lista negra",
   "Removed from spoofed": "Removido de suplantado",
   "Added to spoofed": "Añadido a suplantado",
@@ -1059,8 +781,6 @@ window.i18nDict.es = {
   "Unblacklisted & restored to spoofed": "Se ha eliminado de la lista negra y se ha restablecido a «suplantado»",
   "Blacklisted": "En la lista negra",
   "Blacklist updated, spoofed sync failed": "Se ha actualizado la lista negra; ha fallado la sincronización de suplatanción",
-
-  /* Bulk Actions */
   "All available apps already spoofed": "Todas las aplicaciones disponibles ya han sido suplantadas",
   "Spoofed ${added} apps": "Se añadieron ${added} aplicaciones a suplatandas",
   "Failed to update spoofed": "Falló al actualizar a suplantada",
@@ -1068,26 +788,21 @@ window.i18nDict.es = {
   "Blacklisted ${added} apps": "Se añadieron ${added} aplicaciones a la lista negra",
   "Failed to update blacklist": "Error al actualizar la lista negra",
   "Blacklist updated, spoofed removal failed": "Lista negra actualizada, error al eliminar de suplantadas",
-
-  /* Backup & Restore */
   "Backup saved to Download": "Copia de seguridad guardada en Descargas",
   "Backup failed: ": "Error en la copia de seguridad: ",
   "Restored ${lines.length} apps from backup": "Se restauraron ${lines.length} aplicaciones desde la copia de seguridad",
   "No backup found. Tap Backup first.": "No se encontró ninguna copia de seguridad. Toque primero en Copia de seguridad.",
-
-  /* Additional UI strings */
-  "Checking…": "Comprobando...",
+  "Home": "Inicio",
   "Conflict Resolver": "Resolutor de conflictos",
   "Fix Multiple ROOT implementation": "Corregir varias implementaciones de ROOT",
-  "Home": "Inicio",
   "Choose ROOT implementation..": "Elige la implementación de ROOT..",
-  "Switched to AOSP Keybox": "Cambiado a Caja de Llaves AOSP",
+  "Switched to AOSP Keybox": "Cambiado a Keybox AOSP",
   "Done, Reopen detector to check": "Listo, vuelve a abrir el detector para comprobarlo",
   "Spoofed to Enforcing": "Suplantado a Enforcing",
   "Empty shell command": "Comando de shell vacío",
+  "Shell failed": "Error de Shell",
   "Shell command timed out": "El comando de shell superó el tiempo de espera",
   "Integrity Box Support": "Soporte de Integrity Box",
-  "Keybox is valid": "La Caja de Llaves es válida",
   "Markdown renderer unavailable": "Renderizador de Markdown no disponible",
   "Markdown rendering failed": "Error al renderizar Markdown",
   "Invalid announcement URL": "URL del anuncio no válida",
@@ -1097,6 +812,8 @@ window.i18nDict.es = {
   "This feature is for custom ROM users who need to hide custom ROM detection by spoofing system properties. If you*re on a stock ROM, you don*t need it, and enabling it may modify system properties unnecessarily and cause compatibility issues.": "Esta función es para usuarios de ROM personalizadas que necesitan ocultar su detección suplantando propiedades del sistema. Si usas una ROM de stock, no la necesitas, y activarla puede modificar propiedades del sistema innecesariamente y causar problemas de compatibilidad.",
   "Hook Props scan skipped by user": "Análisis de Hook Props omitido por el usuario",
   "Hook Props skipped by user": "Hook Props omitido por el usuario",
+  "dynamic prop(s) found": "prop(s) dinámica(s) encontrada(s)",
+  "Google Play services": "Servicios de Google Play",
   "Use me if your": "Úsame si el veredicto de ",
   "verdict suddenly starts": " empieza de repente a ",
   "failing after working correctly for some time": "fallar después de haber funcionado bien durante un tiempo",
@@ -1104,11 +821,18 @@ window.i18nDict.es = {
   "app reports your device's": " informa de que ",
   "bootloader as unlocked": "el bootloader de tu dispositivo está desbloqueado",
   "even though your": " aunque ",
-  "keybox is valid": "tu Caja de Llaves es válida",
+  "keybox is valid": "tu Keybox es válido",
   ". This action performs an advanced attestation reinitialization sequence designed to restore consistency across the integrity verification pipeline.": ". Esta acción ejecuta una secuencia avanzada de reinicialización de la atestación diseñada para restaurar la coherencia en todo el proceso de verificación de integridad.",
+  "Exported to /sdcard/MeowLog": "Exportado a /sdcard/MeowLog",
+  "Extract Boot.img": "Extraer Boot.img",
+  "Shell unavailable": "Shell no disponible",
   "Spoof All Apps": "Suplantar todas las apps",
   "Blacklist All Apps": "Poner todas las apps en la lista negra",
-  "Shell unavailable": "Shell no disponible",
+  "ksu/runShell not found": "No se encontró ksu/runShell",
+  "Send": "Enviar",
+  "No.": "N.º",
+  "Checking…": "Comprobando...",
+  "Keybox is valid": "El Keybox es válido",
   "Tile Size": "Tamaño de los mosaicos",
   "Tile size": "Tamaño del mosaico",
   "Adjust action tile size in Minimal UI.": "Ajusta el tamaño de los mosaicos de acción en la interfaz mínima.",
@@ -1159,7 +883,7 @@ window.i18nDict.es = {
   "Version history": "Historial de versiones",
   "Waiting for first version record…": "Esperando el primer registro de versión…",
   "Active provider": "Proveedor activo",
-  "Keybox status": "Estado de la Caja de Llaves",
+  "Keybox status": "Estado del Keybox",
   "Installed modules": "Módulos instalados",
   "Reading module.prop files…": "Leyendo archivos module.prop…",
   "Customize Scope": "Personalizar ámbito",
@@ -1178,18 +902,18 @@ window.i18nDict.es = {
   "Zoom in": "Acercar",
   "Close image viewer": "Cerrar visor de imágenes",
   "Let's fix everything together": "Arreglemos todo juntos",
-  "Keybox XML is malformed": "El XML de la Caja de Llaves está mal formado",
+  "Keybox XML is malformed": "El XML del Keybox está mal formado",
   "Certificate": "Certificado",
-  "No certificates found in keybox": "No se encontraron certificados en la Caja de Llaves",
-  "Keybox check timed out": "La comprobación de la Caja de Llaves superó el tiempo de espera",
+  "No certificates found in keybox": "No se encontraron certificados en el Keybox",
+  "Keybox check timed out": "La comprobación del Keybox superó el tiempo de espera",
   "Run action once": "Ejecuta la acción una vez",
-  "Keybox is revoked": "La Caja de Llaves está revocada",
-  "Keybox expired": "La Caja de Llaves ha caducado",
-  "Keybox integrity check failed": "Falló la comprobación de integridad de la Caja de Llaves",
-  "Error checking keybox": "Error al comprobar la Caja de Llaves",
+  "Keybox is revoked": "El Keybox está revocado",
+  "Keybox expired": "El Keybox ha caducado",
+  "Keybox integrity check failed": "Falló la comprobación de integridad del Keybox",
+  "Error checking keybox": "Error al comprobar el Keybox",
   "Valid until": "Válida hasta",
   "It may stop working within 24 hours.": "Puede dejar de funcionar en 24 horas.",
-  "Checking keybox status…": "Comprobando el estado de la Caja de Llaves…",
+  "Checking keybox status…": "Comprobando el estado del Keybox…",
   "Module version is missing": "Falta la versión del módulo",
   "Module version": "Versión del módulo",
   "Version history could not be saved": "No se pudo guardar el historial de versiones",
@@ -1248,7 +972,7 @@ window.i18nDict.es = {
   "WebView state": "Estado de WebView",
   "Custom ROM properties": "Propiedades de ROM personalizada",
   "Security patch": "Parche de seguridad",
-  "Apps using keybox": "Apps que usan Caja de Llaves",
+  "Apps using keybox": "Apps que usan el Keybox",
   "Blacklisted apps": "Apps en lista negra",
   "INSTALLED MODULES": "MÓDULOS INSTALADOS",
   "No installed modules detected": "No se detectaron módulos instalados",
@@ -1345,25 +1069,25 @@ window.i18nDict.es = {
   "Reset All?": "¿Restablecer todo?",
   "Could not reset target list": "No se pudo restablecer la lista de objetivos",
   "Target list reset to default packages": "Lista de objetivos restablecida a los paquetes predeterminados",
-  "Scan Download or import an XML keybox": "Analizar Download o importar una Caja de Llaves XML",
+  "Scan Download or import an XML keybox": "Analizar Download o importar un Keybox XML",
   "Import / Test": "Importar / Probar",
-  "Select keybox XML file": "Selecciona el archivo XML de la Caja de Llaves",
+  "Select keybox XML file": "Selecciona el archivo XML del Keybox",
   "Scanning Download and loading revocation list...": "Analizando Download y cargando la lista de revocación...",
-  "Keybox Preview": "Vista previa de la Caja de Llaves",
+  "Keybox Preview": "Vista previa del Keybox",
   "Close preview": "Cerrar vista previa",
   "Key algorithm": "Algoritmo de clave",
   "Status list unavailable": "Lista de estado no disponible",
   "Could not read": "No se pudo leer",
-  "Unable to verify keybox": "No se pudo verificar la Caja de Llaves",
+  "Unable to verify keybox": "No se pudo verificar el Keybox",
   "Unable to verify every certificate": "No se pudieron verificar todos los certificados",
-  "Keybox has expired": "La Caja de Llaves ha caducado",
+  "Keybox has expired": "El Keybox ha caducado",
   "Expired on": "Caducó el",
   "Unable to extract": "No se pudo extraer",
   "File reading is not supported by this WebView": "Este WebView no admite la lectura de archivos",
   "Unable to read selected file": "No se pudo leer el archivo seleccionado",
   "File reading was cancelled": "Se canceló la lectura del archivo",
-  "Please select an XML keybox": "Selecciona una Caja de Llaves XML",
-  "Unable to import keybox": "No se pudo importar la Caja de Llaves",
+  "Please select an XML keybox": "Selecciona un Keybox XML",
+  "Unable to import keybox": "No se pudo importar el Keybox",
   "Loading XML…": "Cargando XML…",
   "Unable to read this file.": "No se pudo leer este archivo.",
   "Help make Integrity Box accessible to users around the world.": "Ayuda a que Integrity Box sea accesible para usuarios de todo el mundo.",
@@ -1371,18 +1095,18 @@ window.i18nDict.es = {
   "Become a translator": "Conviértete en traductor",
   "Refresh repository": "Actualizar repositorio",
   "Close repository": "Cerrar repositorio",
-  "Keybox repository": "Repositorio de Cajas de Llaves",
+  "Keybox repository": "Repositorio de Keybox",
   "Repository information": "Información del repositorio",
   "DISCLAIMER": "AVISO LEGAL",
   "An ad appears in the end of this page. DO NOT CLICK IT! It is a scam. Ignore it. Don't fall for it!": "Al final de esta página aparece un anuncio. ¡NO LO PULSES! Es una estafa. Ignóralo. ¡No caigas!",
   "Repository footer cover": "Portada del pie del repositorio",
   "Powered by Tricky Addon Keybox Repository": "Con tecnología de Tricky Addon Keybox Repository",
   "Connecting to repository": "Conectando con el repositorio",
-  "Please wait while the keybox repository loads.": "Espera mientras se carga el repositorio de Cajas de Llaves.",
+  "Please wait while the keybox repository loads.": "Espera mientras se carga el repositorio de Keybox.",
   "Try again": "Reintentar",
   "Check your internet connection if this takes too long.": "Comprueba tu conexión a internet si esto tarda demasiado.",
-  "Downloaded keybox": "Caja de Llaves descargada",
-  "Checking keybox": "Comprobando Caja de Llaves",
+  "Downloaded keybox": "Keybox descargado",
+  "Checking keybox": "Comprobando Keybox",
   "Please wait": "Espera un momento",
   "Working…": "Trabajando…",
   "Updating preference": "Actualizando preferencia",
@@ -1400,30 +1124,30 @@ window.i18nDict.es = {
   "A slow server or network interruption can cause this.": "Un servidor lento o una interrupción de red pueden causarlo.",
   "No internet connection": "Sin conexión a internet",
   "Your device appears to be offline. Reconnect to the internet and tap Try again.": "Tu dispositivo parece estar sin conexión. Vuelve a conectarte a internet y toca Reintentar.",
-  "Your selected keybox source has not been changed.": "La fuente de Caja de Llaves que elegiste no se ha cambiado.",
-  "Keybox download failed": "Error al descargar la Caja de Llaves",
+  "Your selected keybox source has not been changed.": "La fuente de Keybox que elegiste no se ha cambiado.",
+  "Keybox download failed": "Error al descargar el Keybox",
   "Repository download failed": "Error al descargar el repositorio",
-  "Downloading keybox...": "Descargando Caja de Llaves...",
-  "Empty keybox": "Caja de Llaves vacía",
-  "Keybox received from Tricky Addon": "Caja de Llaves recibida de Tricky Addon",
-  "Verifying downloaded keybox…": "Verificando la Caja de Llaves descargada…",
-  "Malformed keybox XML": "XML de Caja de Llaves mal formado",
+  "Downloading keybox...": "Descargando Keybox...",
+  "Empty keybox": "Keybox vacío",
+  "Keybox received from Tricky Addon": "Keybox recibido de Tricky Addon",
+  "Verifying downloaded keybox…": "Verificando el Keybox descargado…",
+  "Malformed keybox XML": "XML de Keybox mal formado",
   "Could not parse certificates": "No se pudieron analizar los certificados",
   "Status could not be verified": "No se pudo verificar el estado",
   "This certificate has expired.": "Este certificado ha caducado.",
   "Revocation status list is missing or invalid. Status is unknown.": "La lista de estado de revocación falta o no es válida. El estado es desconocido.",
   "Revocation status list could not be read. Status is unknown.": "No se pudo leer la lista de estado de revocación. El estado es desconocido.",
-  "Installing keybox...": "Instalando Caja de Llaves...",
-  "Keybox installed": "Caja de Llaves instalada",
-  "Keybox installation failed": "Error al instalar la Caja de Llaves",
-  "Installing keybox": "Instalando Caja de Llaves",
-  "Copying the downloaded keybox and verifying the destination. Please wait.": "Copiando la Caja de Llaves descargada y verificando el destino. Espera un momento.",
-  "Downloading latest keybox…": "Descargando la última Caja de Llaves…",
-  "Downloading keybox": "Descargando Caja de Llaves",
-  "Fetching the latest catalog and decoding a keybox. Please wait.": "Obteniendo el catálogo más reciente y decodificando una Caja de Llaves. Espera un momento.",
-  "Latest keybox downloaded from Specter": "Última Caja de Llaves descargada de Specter",
-  "Reading keybox for verification…": "Leyendo la Caja de Llaves para verificarla…",
-  "Unable to read the downloaded Specter keybox. Status is unknown.": "No se pudo leer la Caja de Llaves descargada de Specter. El estado es desconocido.",
+  "Installing keybox...": "Instalando Keybox...",
+  "Keybox installed": "Keybox instalado",
+  "Keybox installation failed": "Error al instalar el Keybox",
+  "Installing keybox": "Instalando Keybox",
+  "Copying the downloaded keybox and verifying the destination. Please wait.": "Copiando el Keybox descargado y verificando el destino. Espera un momento.",
+  "Downloading latest keybox…": "Descargando el último Keybox…",
+  "Downloading keybox": "Descargando Keybox",
+  "Fetching the latest catalog and decoding a keybox. Please wait.": "Obteniendo el catálogo más reciente y decodificando un Keybox. Espera un momento.",
+  "Latest keybox downloaded from Specter": "Último Keybox descargado de Specter",
+  "Reading keybox for verification…": "Leyendo el Keybox para verificarlo…",
+  "Unable to read the downloaded Specter keybox. Status is unknown.": "No se pudo leer el Keybox descargado de Specter. El estado es desconocido.",
   "Specter download failed": "Error al descargar de Specter",
   "APK Installation": "Instalación de APK",
   "Continue": "Continuar",
@@ -1454,8 +1178,8 @@ window.i18nDict.es = {
   "Canary sync completed": "Sincronización de Canary completada",
   "Canary sync failed": "Falló la sincronización de Canary",
   "DNS Poisoning": "DNS Poisoning",
-  "Enforce keybox reset": "Forzar restablecimiento de Caja de Llaves",
-  "This will skip all safety checks and forcefully update your keybox. This will work only for Tricky Store user.": "Se omitirán todas las comprobaciones de seguridad y se actualizará tu Caja de Llaves a la fuerza. Solo funciona para usuarios de Tricky Store.",
+  "Enforce keybox reset": "Forzar restablecimiento del Keybox",
+  "This will skip all safety checks and forcefully update your keybox. This will work only for Tricky Store user.": "Se omitirán todas las comprobaciones de seguridad y se actualizará tu Keybox a la fuerza. Solo funciona para usuarios de Tricky Store.",
   "Wait on Action": "Esperar en acción",
   "Keeps the action output visible for 10 seconds before closing, useful for root managers that automatically close the terminal and prevent you from reading the output.": "Mantiene visible la salida de la acción durante 10 segundos antes de cerrar; útil para gestores de root que cierran el terminal automáticamente y no te dejan leer la salida.",
   "Integrity on Action": "Integrity en acción",
@@ -1479,7 +1203,7 @@ window.i18nDict.es = {
   "Pausing Zygisk injection may cause Play Integrity checks to fail. Do you want to continue?": "Pausar la inyección de Zygisk puede hacer que fallen las comprobaciones de Play Integrity. ¿Quieres continuar?",
   "Pause injection": "Pausar inyección",
   "Spoofs Android release and SECURITY_PATCH from the selected build profile": "Suplanta la versión de Android y SECURITY_PATCH del perfil de compilación seleccionado",
-  "Use if keybox is banned. It wont pass integrity, but your apps will start working again.": "Úsalo si la Caja de Llaves está baneada. No pasará la integridad, pero tus apps volverán a funcionar.",
+  "Use if keybox is banned. It wont pass integrity, but your apps will start working again.": "Úsalo si el Keybox está baneado. No pasará la integridad, pero tus apps volverán a funcionar.",
   "Vending SDK set to Android": "Vending SDK establecido en Android",
   "Flag enabled": "Flag activada",
   "Flag disabled": "Flag desactivada",
